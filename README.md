@@ -4,7 +4,7 @@ Watch HTTP endpoints for new and changed files, mirror them locally, and get not
 
 Built for the annoying case: a publisher drops PDFs on a web server, tells nobody, and offers no feed, no listing, and no sane 404. mirrorwatch notices anyway, and brings you a copy.
 
-- **No dependencies.** Python standard library only. The Docker image is `python:3.12-alpine` plus one package directory.
+- **No dependencies.** Python standard library only. The Docker image is `python:3.15-alpine` plus one package directory.
 - **Content-aware.** Compares SHA-256, not just `Last-Modified`. A re-upload of identical bytes stays quiet.
 - **Server quirks live in config, not code.** Detection rules are data, so a server that answers `HTTP 200` for missing files is a config entry rather than a fork.
 - **Mirrors and archives.** Every version is kept, so you can diff last year's flyer against this year's.
